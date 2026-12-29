@@ -47,6 +47,8 @@ Everyone can read what you write here, so leave out phone numbers and personal d
 ## Our other apps
 
 - [**Yumnak Calendar**](https://github.com/01Blob/taqwim-yamnak/blob/main/README.en.md): Hijri and Gregorian dates, prayer times and reminders
+- [**Neon Calculator**](https://github.com/01Blob/neon-calculator/blob/main/README.en.md): Discounts, VAT and installments, answered as you type
+- [**Bila Hifz**](https://github.com/01Blob/bila-hifz/blob/main/README.en.md): Message any WhatsApp number without saving it
 - [**Rasid**](https://github.com/01Blob/rasid/blob/main/README.en.md): Which GitHub projects are rising, explained in Arabic
 
 ## Find us
